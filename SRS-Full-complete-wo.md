@@ -378,7 +378,7 @@ So that, I can either add course to organise my Class and create Workshop event
 Confirmation:
 Users can create tasks, assign them to individuals or groups, set deadlines, and track progress.
 
-[CSE327 SRS pdf file.pdf](https://github.com/zulker99/Cse-327/files/14891661/CSE327.SRS.pdf.file.pdf)
+
 
 10) As an admin,
 I want to manage user complains and monitor user activity
