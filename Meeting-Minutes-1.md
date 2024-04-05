@@ -1,14 +1,14 @@
-Date/Location: 05-April-2024, Discord
-Attendees: Zulker Nain Mahbub (ZN), Muhammad Raiyan Alam (MR)
-Start Time: 7:30PM
-End Time: 8:00AM (13-hrs)
+### Date/Location: 05-April-2024, Discord
+### Attendees: Zulker Nain Mahbub (ZN), Muhammad Raiyan Alam (MR)
+### Start Time: 7:30PM
+### End Time: 8:00AM (13-hrs)
 
 
-Decisions:
+# Decisions:
 ***
 * Bootstraps and MERN will be used for the project
 
-Actions
+# Actions
 ***
 * Done with SRS
 * Done with Documentation in Github Wiki
