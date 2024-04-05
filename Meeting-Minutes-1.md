@@ -1,4 +1,4 @@
-### Date/Location: 05-April-2024, Discord
+### Date/Location: 05-April-2024, Discord Google Meet
 ### Attendees: Zulker Nain Mahbub (ZN), Muhammad Raiyan Alam (MR)
 ### Start Time: 7:30PM
 ### End Time: 8:00AM (13-hrs)
