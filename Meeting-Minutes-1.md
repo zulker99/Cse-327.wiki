@@ -7,6 +7,8 @@
 # Decisions:
 ***
 * Bootstraps and MERN will be used for the project
+* MR will check the coding standards
+* ZN will look after Documentation Tools
 
 # Actions
 ***
