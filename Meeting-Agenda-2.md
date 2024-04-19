@@ -2,6 +2,7 @@
 ***
 
 **Date/Location:** 18-April-2024, Discord
+
 **Information Updates/Reminders**
 ***
 
