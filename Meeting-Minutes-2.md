@@ -11,22 +11,21 @@
 * Done with UIs
 * Done with Trello Management Task
 
-<html>
-<body>
-<!--StartFragment-->
-Action | Allocated team member(s) | deadline
--- | -- | --
-Use case diagram | AS, A | 16/08/2020
-Use case details | MS, MA | 16/08/2020
-Create a Draft UI Design for "Search Similar Medicine" Use Case | MS | 16/08/2020
-Create a Draft UI Design for "Check Covid-19 Symptoms Online" Use Case | MS | 16/08/2020
-Create a Draft UI Design for "Plasma Service" Use Case | AS | 16/08/2020
-Create a Draft UI Design for "Get Emergency Services" Use Case | AS | 16/08/2020
-Create a Draft UI Design for "Reserve Hospital Facilities" Use Case | A | 16/08/2020
-Create a Draft UI Design for "Order Covid-19 Test in Home" Use Case | A | 16/08/2020
-Create a Draft UI Design for "Blog" Use Case | MA | 16/08/2020
-Create a Draft UI Design for "Consult Doctor" Use Case | MA | 16/08/2020
+**Muhammad Raiyan Alam (MR):**
+* Made USE Case Diagram using FlowChart
 
-<!--EndFragment-->
-</body>
-</html>
+**Making UI of**
+* Google Calender and Events
+* CGPA Calculator HTML files
+* Create and Update Post HTML files
+* Buy and Sell Used Book HTML files
+
+**Zulker Nain Mahbub (ZN):**
+* Documentation Tool
+* Coding Standard
+* Wireframing
+
+**Making UI of**
+* Customer Dashboard HTML files
+* Admin Dashboard HTML files
+* Sell ebooks or PDFs HTML files
